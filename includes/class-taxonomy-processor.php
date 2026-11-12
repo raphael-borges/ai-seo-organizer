@@ -38,6 +38,7 @@ class AI_SEO_Taxonomy_Processor
 
         $lines[] = 'TAXONOMY_TYPE: ' . $term->taxonomy;
         $lines[] = 'TERM_NAME: ' . $name;
+        $lines[] = 'TERM_SLUG: ' . $term->slug;
         if ($desc !== '') $lines[] = 'TERM_DESCRIPTION: ' . mb_substr(wp_strip_all_tags($desc), 0, 500);
         if ($count > 0)   $lines[] = 'POSTS_USING_THIS_TERM: ' . $count;
 
@@ -47,6 +48,7 @@ class AI_SEO_Taxonomy_Processor
 
         $lines[] = '';
         $lines[] = 'Use COMPANY_CONTEXT (when present) to match brand tone.';
+        $lines[] = 'If TERM_SLUG contains a clear keyword (dashes → spaces) that is NOT obvious from TERM_NAME, prefer it as the focus keyword when it makes sense in pt-BR.';
         $lines[] = 'Return ONLY a JSON object:';
         if ($needs['focuskw']) $lines[] = '- "focus_keyword": main keyword (2-4 words, pt-BR)';
         if ($needs['title'])   $lines[] = '- "meta_title": SEO title max 60 chars, pt-BR';

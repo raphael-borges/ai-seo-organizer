@@ -19,6 +19,7 @@ class AI_SEO_Prompt
             $lines[] = '';
         }
         $lines[] = 'POST_TITLE: ' . $post->post_title;
+        $lines[] = 'POST_SLUG: '  . $post->post_name;
         $lines[] = 'POST_EXCERPT: ' . $excerpt;
 
         $existing_fk = trim((string) $seo->get_focus_keyword($post->ID));
@@ -57,6 +58,7 @@ class AI_SEO_Prompt
 
         $lines[] = '';
         $lines[] = 'Use COMPANY_CONTEXT (when present) to match brand tone.';
+        $lines[] = 'If POST_SLUG contains a clear keyword (dashes → spaces) that is NOT obvious from POST_TITLE, prefer it as the focus keyword when it makes sense in pt-BR.';
         $lines[] = 'Return ONLY a JSON object:';
         if ($needs['focuskw'])  $lines[] = '- "focus_keyword": main keyword (2-4 words, pt-BR)';
         if ($needs['title'])    $lines[] = '- "meta_title": SEO title max 60 chars, pt-BR';
