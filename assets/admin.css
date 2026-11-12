@@ -1,0 +1,323 @@
+.ai-seo-wrap h2 {
+  margin-top: 32px;
+}
+.ai-seo-stats {
+  background: #fff;
+  padding: 12px 16px;
+  border-left: 4px solid #2271b1;
+  margin: 16px 0;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.ai-seo-tip {
+  background: #fff8e5;
+  border-left: 4px solid #dba617;
+  padding: 10px 14px;
+  margin: 8px 0 16px;
+}
+.ai-seo-pt-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.ai-seo-pt-item {
+  background: #fff;
+  padding: 10px 12px;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ai-seo-pt-item code {
+  color: #666;
+  font-size: 11px;
+  margin-left: auto;
+}
+.ai-seo-providers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(440px, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+.ai-seo-provider-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+}
+.ai-seo-provider-card.primary {
+  border: 2px solid #2271b1;
+}
+.ai-seo-provider-card.fallback {
+  border: 2px solid #8c8f94;
+}
+.ai-seo-provider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.ai-seo-provider-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.ai-seo-badge {
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.ai-seo-badge.bg-primary {
+  background: #2271b1;
+}
+.ai-seo-badge.bg-gray {
+  background: #8c8f94;
+}
+.ai-seo-provider-card label {
+  display: block;
+  margin: 12px 0 4px;
+}
+.ai-seo-provider-card input[type="text"],
+.ai-seo-provider-card input[type="url"],
+.ai-seo-provider-card input[type="password"],
+.ai-seo-provider-card select {
+  width: 100%;
+  padding: 6px 8px;
+}
+.ai-seo-model-badge {
+  font-size: 11px;
+  font-weight: normal;
+  padding: 1px 6px;
+  border-radius: 8px;
+  color: #fff;
+  margin-left: 6px;
+}
+.ai-seo-model-badge.vision {
+  background: #00a32a;
+}
+.ai-seo-model-badge.text {
+  background: #8c8f94;
+}
+.ai-seo-provider-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.ai-seo-status {
+  font-size: 11px;
+  color: #666;
+}
+.ai-seo-provider-note {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.4;
+}
+.ai-seo-context {
+  font-family: monospace;
+  font-size: 12px;
+}
+.ai-seo-prompt-preview {
+  background: #f6f7f7;
+  padding: 10px;
+  white-space: pre-wrap;
+  font-size: 12px;
+  max-height: 400px;
+  overflow: auto;
+}
+.ai-seo-progress-bar {
+  max-width: 600px;
+  background: #f0f0f1;
+  border-radius: 4px;
+  overflow: hidden;
+  height: 22px;
+}
+#ai-bar {
+  height: 100%;
+  width: 0;
+  background: #2271b1;
+  transition: width 0.3s;
+}
+
+/* painel de modelos */
+.ai-seo-models-panel {
+  margin-top: 6px;
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+.ai-seo-models-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-bottom: 1px solid #eee;
+}
+.ai-seo-models-header input {
+  flex: 1;
+  padding: 4px 6px;
+}
+.ai-seo-models-count {
+  font-size: 11px;
+  color: #666;
+  white-space: nowrap;
+}
+.ai-seo-models-close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  line-height: 1;
+  color: #666;
+  cursor: pointer;
+  padding: 0 4px;
+}
+.ai-seo-models-close:hover {
+  color: #d63638;
+}
+.ai-seo-models-list {
+  overflow-y: auto;
+  max-height: 260px;
+}
+.ai-seo-model-item {
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f5f5f5;
+}
+.ai-seo-model-item:hover {
+  background: #f0f6fc;
+}
+.ai-seo-model-name {
+  font-family: monospace;
+  word-break: break-all;
+}
+.ai-seo-model-empty,
+.ai-seo-model-more {
+  padding: 10px;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+
+/* highlight de log novo */
+.ai-seo-log-new {
+  animation: ai-seo-flash 1.6s ease-out;
+}
+@keyframes ai-seo-flash {
+  0% {
+    background: #fff8c4;
+  }
+  100% {
+    background: transparent;
+  }
+}
+
+/* abas */
+.ai-seo-tabs {
+  margin-bottom: 16px;
+}
+.ai-seo-tabs .nav-tab .ai-seo-tab-hint {
+  font-size: 11px;
+  font-weight: normal;
+  color: #646970;
+  margin-left: 4px;
+}
+.ai-seo-tabs .nav-tab-active .ai-seo-tab-hint {
+  color: #2271b1;
+}
+.ai-seo-tab-panel {
+  padding: 0 4px;
+}
+.ai-seo-tab-panel h2:first-child {
+  margin-top: 20px;
+}
+
+/* ═══ Backlinks ═══ */
+.ai-seo-bl-empty {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  background: #f6f7f7;
+  border: 1px dashed #c3c4c7;
+  border-radius: 4px;
+}
+.ai-seo-bl-card {
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-left: 4px solid #2271b1;
+  border-radius: 4px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.ai-seo-bl-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.ai-seo-bl-grid label {
+  display: block;
+}
+.ai-seo-bl-grid input {
+  width: 100%;
+  padding: 6px 8px;
+  margin-top: 4px;
+}
+.ai-seo-bl-pt-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  padding: 8px 10px;
+  background: #f6f7f7;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+.ai-seo-bl-pt-item {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.ai-seo-bl-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  font-size: 12px;
+}
+.ai-seo-bl-flags label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.ai-seo-bl-max input {
+  width: 50px;
+  margin-left: 4px;
+}
+.ai-seo-bl-flags .ai-seo-bl-remove {
+  margin-left: auto;
+  color: #d63638;
+}
+.ai-seo-bl-pt-hint {
+  font-size: 11px;
+  color: #666;
+  margin: -4px 0 10px;
+  padding: 0 2px;
+}
+/* ═══ Posts alterados (backlinks) ═══ */
+#ai-seo-bl-changed-table td {
+  vertical-align: middle;
+}
+#ai-seo-bl-changed-table tr.ai-seo-log-new {
+  animation: ai-seo-flash 1.6s ease-out;
+}
